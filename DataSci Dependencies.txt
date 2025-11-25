@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+streamlit
+joblib
+matplotlib
+lightgbm
+Newspaper3k
+lxml[html_clean]
